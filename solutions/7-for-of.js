@@ -1,3 +1,17 @@
 // BEGIN
+const calculateAverage = (values) => {
+  if (values.length === 0) {
+    return null;
+  }
 
+  let total = 0;
+
+  for (const value of values) {
+    total += value;
+  }
+
+  return total / values.length;
+};
+
+export default calculateAverage;
 // END
